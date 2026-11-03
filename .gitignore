@@ -1,0 +1,6 @@
+backend/storage/*.sqlite
+backend/storage/*.sqlite-*
+python/model_artifact.json
+__pycache__/
+.DS_Store
+
